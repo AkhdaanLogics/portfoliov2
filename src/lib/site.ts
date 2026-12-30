@@ -4,8 +4,8 @@ export const site = {
   initials: "MA",
   role: "AI Engineer",
   heroRoleLines: ["AI Engineer", "& Developer"],
-  location: "Klaten",
-  located: ["Located", "in", "Klaten"] as const,
+  location: "Indonesia",
+  located: ["Located", "in", "Indonesia"] as const,
   email: "makhdaan7@gmail.com",
   phone: "+62 877 5228 4753",
   phoneHref: "tel:+6287752284753",
@@ -17,7 +17,7 @@ export const site = {
   ],
   year: "2026",
   timeZone: "Asia/Jakarta",
-  city: "Klaten, Indonesia",
+  city: "Indonesia",
   intro:
     "Turning bold ideas into intelligent products. Machine learning, AI and modern web experiences, built with clarity, character and intent.",
   introLines: [

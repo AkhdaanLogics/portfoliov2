@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     template: `%s — ${site.name}`,
   },
   description:
-    "Muhammad Akhdaan is an AI Engineer based in Klaten, Indonesia, building machine learning systems, AI products and modern web experiences.",
+    "Muhammad Akhdaan is an AI Engineer based in Indonesia, building machine learning systems, AI products and modern web experiences.",
   authors: [{ name: site.name, url: site.linkedin }],
   creator: site.name,
   keywords: [
@@ -25,21 +25,20 @@ export const metadata: Metadata = {
     "AI",
     "web developer",
     "portfolio",
-    "Klaten",
     "Indonesia",
   ],
   openGraph: {
     type: "website",
     title: `${site.name} — ${site.role}`,
     description:
-      "AI Engineer based in Klaten, Indonesia. Selected AI and web projects, approach and contact.",
+      "AI Engineer based in Indonesia. Selected AI and web projects, approach and contact.",
     locale: "en_US",
   },
   twitter: {
     card: "summary_large_image",
     title: `${site.name} — ${site.role}`,
     description:
-      "AI Engineer based in Klaten, Indonesia. Selected AI and web projects, approach and contact.",
+      "AI Engineer based in Indonesia. Selected AI and web projects, approach and contact.",
   },
 };
 

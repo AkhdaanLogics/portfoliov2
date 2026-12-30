@@ -190,9 +190,6 @@ export default function ContactPage() {
                   <p>AI Engineer &amp; Developer</p>
                 </li>
                 <li>
-                  <p>Klaten, Central Java</p>
-                </li>
-                <li>
                   <p>Indonesia</p>
                 </li>
               </ul>
