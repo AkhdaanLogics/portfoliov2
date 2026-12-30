@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <radialGradient id="bg" cx="0.35" cy="0.25" r="0.9">
+      <stop offset="0" stop-color="#c9cecd"/>
+      <stop offset="0.6" stop-color="#a7adac"/>
+      <stop offset="1" stop-color="#8d9392"/>
+    </radialGradient>
+    <linearGradient id="sweater" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d2d33"/>
+      <stop offset="1" stop-color="#0f1a1e"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#bbaa9a"/>
+      <stop offset="1" stop-color="#8f7b6d"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <clipPath id="circle"><circle cx="200" cy="200" r="200"/></clipPath>
+  </defs>
+  <g clip-path="url(#circle)">
+    <rect width="400" height="400" fill="url(#bg)"/>
+    <path d="M32 400 C 44 306 96 254 200 254 C 304 254 356 306 368 400 Z" fill="url(#sweater)"/>
+    <ellipse cx="200" cy="192" rx="66" ry="82" fill="url(#skin)"/>
+    <path d="M134 192 C 128 130 156 96 200 96 C 246 96 272 132 266 194 C 258 150 236 126 200 122 C 168 126 144 148 134 192 Z" fill="#3b332c"/>
+    <path d="M160 254 C 178 268 222 268 240 254" fill="none" stroke="#26383e" stroke-width="3"/>
+    <rect width="400" height="400" filter="url(#grain)" opacity="0.12"/>
+  </g>
+</svg>

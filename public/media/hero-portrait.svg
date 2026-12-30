@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1087 1139" width="1087" height="1139">
+  <defs>
+    <linearGradient id="studio" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#aaaead"/>
+      <stop offset="0.55" stop-color="#9da2a1"/>
+      <stop offset="1" stop-color="#8f9493"/>
+    </linearGradient>
+    <radialGradient id="light" cx="0.58" cy="0.26" r="0.7">
+      <stop offset="0" stop-color="#c3c6c4" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#c3c6c4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sweater" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#18272c"/>
+      <stop offset="0.5" stop-color="#0f1c21"/>
+      <stop offset="1" stop-color="#1d2f35"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="0.2" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#b9a898"/>
+      <stop offset="0.6" stop-color="#a18f80"/>
+      <stop offset="1" stop-color="#8a786b"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="1" y2="0.7">
+      <stop offset="0" stop-color="#413a34"/>
+      <stop offset="0.55" stop-color="#2d2823"/>
+      <stop offset="1" stop-color="#221e1a"/>
+    </linearGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.45" r="0.75">
+      <stop offset="0.55" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.16"/>
+    </radialGradient>
+    <filter id="soft" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <clipPath id="frame">
+      <rect width="1087" height="1139"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1087" height="1139" fill="url(#studio)"/>
+    <rect width="1087" height="1139" fill="url(#light)"/>
+    <path d="M260 1139 C 268 985 326 842 438 782 C 478 760 507 748 543 748 C 583 748 615 760 653 782 C 765 844 822 986 828 1139 Z" fill="url(#sweater)"/>
+    <path d="M490 742 C 490 706 479 686 474 659 C 508 683 575 684 612 659 C 606 688 596 707 596 742 C 580 764 505 765 490 742 Z" fill="url(#skin)" filter="url(#soft)" opacity="0.96"/>
+    <ellipse cx="546" cy="500" rx="148" ry="196" fill="url(#skin)"/>
+    <path d="M398 506 C 388 389 438 302 546 300 C 656 298 702 384 694 496 C 689 574 666 640 640 674 C 621 699 583 719 546 719 C 509 719 471 699 452 674 C 426 640 405 576 398 506 Z" fill="url(#hair)" opacity="0.16"/>
+    <path d="M405 470 C 395 351 451 292 548 292 C 646 292 699 352 690 466 C 681 386 642 352 597 344 C 532 366 468 356 435 396 C 421 414 412 440 405 470 Z" fill="url(#hair)"/>
+    <path d="M398 490 C 390 450 398 408 424 386 C 415 438 414 486 424 526 C 411 520 402 507 398 490 Z" fill="#332c26" opacity="0.9"/>
+    <path d="M688 494 C 698 451 691 411 669 386 C 674 436 674 486 663 528 C 676 522 684 510 688 494 Z" fill="#2c2621" opacity="0.85"/>
+    <path d="M468 544 C 487 533 511 531 528 537" fill="none" stroke="#6d5c50" stroke-width="5" stroke-linecap="round" opacity="0.65"/>
+    <path d="M572 537 C 592 531 615 535 630 544" fill="none" stroke="#6d5c50" stroke-width="5" stroke-linecap="round" opacity="0.6"/>
+    <path d="M474 602 C 500 617 527 623 548 622" fill="none" stroke="#6f574c" stroke-width="4" stroke-linecap="round" opacity="0.4"/>
+    <path d="M548 622 C 575 623 595 612 613 596" fill="none" stroke="#6f574c" stroke-width="4" stroke-linecap="round" opacity="0.32"/>
+    <path d="M450 605 C 475 589 487 577 492 560" fill="none" stroke="#7c685b" stroke-width="3" stroke-linecap="round" opacity="0.3"/>
+    <path d="M644 604 C 625 589 616 575 614 558" fill="none" stroke="#7c685b" stroke-width="3" stroke-linecap="round" opacity="0.28"/>
+    <path d="M505 748 C 545 775 583 775 625 748 C 647 775 660 812 666 848 C 625 878 507 878 462 848 C 470 812 484 774 505 748 Z" fill="#111e23"/>
+    <path d="M475 767 C 507 790 575 792 616 764" fill="none" stroke="#27383e" stroke-width="3" opacity="0.8"/>
+    <rect width="1087" height="1139" fill="url(#vignette)"/>
+    <rect width="1087" height="1139" filter="url(#grain)" opacity="0.13"/>
+  </g>
+</svg>

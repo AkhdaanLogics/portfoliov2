@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1900" width="1600" height="1900">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0" stop-color="#c9d6d8"/>
+      <stop offset="0.55" stop-color="#a9bcc1"/>
+      <stop offset="1" stop-color="#8ba2a8"/>
+    </linearGradient>
+    <linearGradient id="road" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7d8586"/>
+      <stop offset="1" stop-color="#5f686a"/>
+    </linearGradient>
+    <linearGradient id="building" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0" stop-color="#c2cfd0"/>
+      <stop offset="1" stop-color="#9aa9ac"/>
+    </linearGradient>
+    <linearGradient id="figure" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#263439"/>
+      <stop offset="1" stop-color="#121d21"/>
+    </linearGradient>
+    <filter id="blurA" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="1900" fill="url(#sky)"/>
+  <g opacity="0.92">
+    <rect x="0" y="250" width="300" height="1050" fill="#b6c3c4"/>
+    <rect x="250" y="140" width="360" height="1160" fill="url(#building)"/>
+    <rect x="940" y="210" width="300" height="1090" fill="#adbbbd"/>
+    <rect x="1200" y="120" width="400" height="1180" fill="url(#building)"/>
+    <g fill="#7f9094" opacity="0.75">
+      <rect x="300" y="210" width="34" height="120"/>
+      <rect x="360" y="210" width="34" height="120"/>
+      <rect x="420" y="210" width="34" height="120"/>
+      <rect x="480" y="210" width="34" height="120"/>
+      <rect x="300" y="380" width="34" height="120"/>
+      <rect x="360" y="380" width="34" height="120"/>
+      <rect x="420" y="380" width="34" height="120"/>
+      <rect x="480" y="380" width="34" height="120"/>
+      <rect x="990" y="280" width="26" height="96"/>
+      <rect x="1040" y="280" width="26" height="96"/>
+      <rect x="1090" y="280" width="26" height="96"/>
+      <rect x="1260" y="190" width="42" height="110"/>
+      <rect x="1330" y="190" width="42" height="110"/>
+      <rect x="1400" y="190" width="42" height="110"/>
+      <rect x="1260" y="350" width="42" height="110"/>
+      <rect x="1330" y="350" width="42" height="110"/>
+      <rect x="1400" y="350" width="42" height="110"/>
+    </g>
+    <rect x="560" y="430" width="360" height="870" fill="#8d9b9d" opacity="0.5"/>
+    <rect x="0" y="1200" width="1600" height="700" fill="url(#road)"/>
+    <path d="M0 1240 L1600 1180 L1600 1300 L0 1360 Z" fill="#6e7778"/>
+    <g fill="#e7eceb" opacity="0.85">
+      <rect x="140" y="1450" width="120" height="14" transform="rotate(-2 200 1457)"/>
+      <rect x="430" y="1430" width="120" height="14" transform="rotate(-2 490 1437)"/>
+      <rect x="720" y="1410" width="120" height="14" transform="rotate(-2 780 1417)"/>
+      <rect x="1010" y="1390" width="120" height="14" transform="rotate(-2 1070 1397)"/>
+      <rect x="1300" y="1370" width="120" height="14" transform="rotate(-2 1360 1377)"/>
+    </g>
+  </g>
+  <g filter="url(#blurA)" opacity="0.28">
+    <ellipse cx="780" cy="1560" rx="260" ry="40" fill="#0c1417"/>
+  </g>
+  <g>
+    <path d="M666 1760 C 690 1500 730 1310 790 1300 C 850 1312 886 1490 916 1760 Z" fill="url(#figure)"/>
+    <ellipse cx="792" cy="1148" rx="82" ry="105" fill="#8d786a"/>
+    <path d="M716 1120 C 714 1046 750 1012 796 1012 C 842 1012 874 1048 868 1122 C 860 1070 834 1050 810 1046 C 784 1060 752 1058 736 1078 C 726 1091 720 1105 716 1120 Z" fill="#2e2722"/>
+    <path d="M710 1290 C 744 1268 760 1248 766 1220 C 790 1240 820 1240 842 1218 C 848 1248 864 1270 892 1288 C 856 1310 746 1312 710 1290 Z" fill="#1a262b"/>
+    <path d="M762 1190 L 826 1190 L 830 1300 L 758 1300 Z" fill="#8d786a" opacity="0.85"/>
+  </g>
+  <rect width="1600" height="1900" filter="url(#grain)" opacity="0.16"/>
+  <rect width="1600" height="1900" fill="#0f1a1e" opacity="0.06"/>
+</svg>
