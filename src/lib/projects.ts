@@ -20,6 +20,7 @@ export type Project = {
 type ProjectSeed = Omit<Project, "summary" | "intro" | "credits" | "accent"> & {
   summary?: string;
   intro?: string;
+  credits?: string;
 };
 
 const ACCENTS = [
@@ -34,6 +35,25 @@ const ACCENTS = [
 ];
 
 const seeds: ProjectSeed[] = [
+  {
+    slug: "vangrove",
+    title: "Vangrove",
+    year: "2026",
+    type: "AI Agriculture Platform",
+    services: "AI Engineering",
+    categories: ["AI", "Web"],
+    cover: "/media/project-vangrove-1.png",
+    gallery: [
+      "/media/project-vangrove-2.png",
+      "/media/project-vangrove-3.png",
+    ],
+    featured: true,
+    credits: "AI Engineer: Akhdaan",
+    summary:
+      "AI-powered smart agriculture platform integrating Computer Vision, Machine Learning, and GIS for early plant disease detection and agricultural monitoring.",
+    intro:
+      "Vangrove is an AI-powered smart agriculture platform that combines Computer Vision, Machine Learning and Geographic Information Systems to support early plant disease detection and agricultural monitoring. As AI Engineer, I contributed to image-classification-based plant disease detection, built and integrated FastAPI AI services into the web ecosystem, and prepared Docker and Railway deployments with Python, TensorFlow and the Gemini API alongside Data Scientists and Full-Stack Developers.",
+  },
   {
     slug: "kerjainmas",
     title: "KerjainMas",
@@ -185,7 +205,7 @@ export const projects: Project[] = seeds.map((project, index) => ({
   intro:
     project.intro ??
     `A study in clarity and character. The project brings together a considered typographic system, confident imagery and a small set of interactions that make the experience feel lived-in rather than over-designed.`,
-  credits: "Design & development: Akhdaan",
+  credits: project.credits ?? "Design & development: Akhdaan",
 }));
 
 export const activeProjects = projects.filter((project) => !project.archived);
